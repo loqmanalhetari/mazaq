@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>مذاق</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@dawod/thmanyah-font-web/sans.css">
+        <link rel="stylesheet" href="style.css">
+        
+    </head>
+    <body>
+        <header>
+            <a href="#home" class="logo">مذاق</a>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#menu">القائمة</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                    <li><a href="#about">قصتنا</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="home" class="hero">
+                <h1>مرحبا بكم في مذاق </h1>
+                <p>نقدم اشهى الاطباق الطازجة بنكهات هادئة وتجربة مريحة</p>
+                <a href="#menu" class="btn">تصفح القائمة</a>
+            </section>
+            
+            <section id="menu" class="menu">
+                <h2>قائمة الطعام </h2>
+
+                <div class="cards">
+                    <article class="card">
+                        <img src="img/XTUDO.jpeg" alt="برجر">                               <h3>برجر لحم</h3>
+                        <p>قطعة لحم طازجة مشوية مع جبن وخضار </p>
+                        <span class="price">20 ريال</span>
+                        <a href="#burger" class="btn-small">التفاصيل</a>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/_ (1).jpeg" alt="بروست">                        <h3>بروست دجاج</h3>
+                        <p>دجاج مقرمش بتتبيلة خاصة مع بطاطس</p>
+                        <span class="price">30 ريال</span>
+                        <a href="#broast" class="btn-small">التفاصيل</a>
+                    </article>
+
+                    <article class="card">
+    <img src="img/Delicious Pizza.jpeg" alt="بيتزا">                        <h3>بيتزا</h3>
+                          <p>عجينة طازجة بصوص الطماطم وجبن الموزاريلا</p>
+                        <span class="price">35 ريال</span>
+                        <a href="#pizza" class="btn-small">التفاصيل</a>
+                    </article>
+                </div>
+                
+                <div id="burger" class="modal">
+                    <div class="modal-box">
+                        <a href="#menu" class="close">×</a>
+                        <h3>برجر لحم</h3>
+                            <p>المكونات: لحم بقري طازج، جبن شيدر، خس، طماطم، صوص خاص.</p>
+                            <p>وقت التحضير: 12 دقيقة</p>
+                            <p class="price">20 ريال</p>
+                    </div>
+                </div>
+
+                 <div id="broast" class="modal">
+                    <div class="modal-box">
+                        <a href="#menu" class="close">×</a>
+                        <h3>بروست دجاج </h3>
+                            <p>المكونات: دجاج طازج، تتبيلة بهارات، بطاطس، ثومية.</p>
+                        <p>وقت التحضير: 15 دقيقة</p>
+                            <p class="price">30 ريال</p>
+                    </div>
+                </div>
+
+                <div id="pizza" class="modal">
+                    <div class="modal-box">
+                        <a href="#menu" class="close">×</a>
+                        <h3>بيتزا</h3>
+                        <p>المكونات: عجينة منزلية، صوص طماطم، موزاريلا، ريحان.</p>                              <p>وقت التحضير: 15 دقيقة</p>
+                        <p class="price">35 ريال</p>
+                    </div>
+                </div>
+            </section>
+            <section id="about" class="about">
+  <h2>قصتنا</h2>
+
+  <div class="story">
+    <div class="progress">
+      <div class="progress-bar"></div>
+    </div>
+
+    <div class="scenes">
+      <div class="scene s1">
+        <span>2020</span>
+        <h3>البداية</h3>
+        <p>بدأت الفكرة بوصفة منزلية بسيطة وهدف واحد: طعم صادق يريح البال.</p>
+      </div>
+
+      <div class="scene s2">
+        <span>2023</span>
+        <h3>أول فرع</h3>
+        <p>افتتحنا مطعم مذاق في الرياض - حي الرمال بتصميم هادئ ودافئ.</p>
+      </div>
+
+      <div class="scene s3">
+        <span>2026</span>
+        <h3>اليوم</h3>
+        <p>نقدم البرجر والبروست والبيتزا طازجة يومياً كما نحب أن نأكلها.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="reserve" class="reserve">
+  <h2>احجز طاولتك</h2>
+  <p>اختَر الوقت المناسب لك وسنجهز طاولتك بكل هدوء.</p>
+
+  <form class="reserve-form">
+    <div class="field">
+      <label for="name">الاسم الكامل</label>
+      <input type="text" id="name" placeholder="اكتب اسمك" required>
+    </div>
+
+    <div class="field">
+      <label for="phone">رقم الجوال</label>
+      <input type="tel" id="phone" placeholder="05xxxxxxxx" required>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="date">التاريخ</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <div class="field">
+        <label for="time">الوقت</label>
+        <input type="time" id="time" required>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="guests">عدد الأشخاص</label>
+      <select id="guests">
+        <option>شخص واحد</option>
+        <option>شخصان</option>
+        <option>3 - 4 أشخاص</option>
+        <option>5 أشخاص أو أكثر</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn">تأكيد الحجز</button>
+  </form>
+</section>
+        </main>
+        <footer id="contact">
+  <h3>مطعم مذاق</h3>
+  <p>العنوان: الرياض - حي الرمال</p>
+  <p>الهاتف: <a href="tel:+966509923808">0509923808</a></p>
+  <p>أوقات العمل: يومياً من 12 ظهراً إلى 12 منتصف الليل</p>
+</footer>
+    </body>
+</html>

@@ -90,7 +90,7 @@ nav a:hover {
   align-items: center;
   color: var(--light);
   background: linear-gradient(rgba(20, 20, 20, 0.55), rgba(20, 20, 20, 0.75)),
-              url("img/_.jpeg") center / cover;
+              url("img/hero.jpeg") center / cover;
 }
 
 .hero h1 {
